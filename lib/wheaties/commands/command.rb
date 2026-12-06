@@ -1,6 +1,7 @@
 class Command
   include Mongoid::Document
   include Mongoid::Timestamps
+  include Wheaties::ReadOnly::Guard
 
   # Attributes
   attr_accessor :commit_message, :find_by_regex_match_data

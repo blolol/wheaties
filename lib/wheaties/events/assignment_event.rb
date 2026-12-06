@@ -9,7 +9,9 @@ module Wheaties
     end
 
     def run
-      if value.blank?
+      if ReadOnly.enabled?
+        @message.reply(ReadOnly.assignment_message, true)
+      elsif value.blank?
         warn_about_blank_value
       else
         command.assign_value(value, @message)

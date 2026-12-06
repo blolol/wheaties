@@ -14,6 +14,7 @@ require 'wheaties/concerns/command_assignable'
 require 'wheaties/concerns/plain_text_documentable'
 
 require 'wheaties/commands/built_in_command'
+require 'wheaties/read_only'
 require 'wheaties/commands/command'
 require 'wheaties/commands/plain_text_command'
 require 'wheaties/commands/random_line_command'

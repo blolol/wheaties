@@ -97,6 +97,8 @@ Wheaties can be configured using the following environment variables.
 | `WHEATIES_CDN_BASE_URL` | **Required** | The base URL to Wheaties' CDN, used by `Wheaties::CdnHelpers` |
 | `WHEATIES_CDN_BUCKET` | **Required** | The S3 bucket name used by `Wheaties::CdnHelpers` |
 | `WHEATIES_ENV` | Optional | The environment to use (`development`, `staging`, `production`) |
+| `WHEATIES_READ_ONLY` | Optional | Set to `true` for the cutover to Wheaties v3: commands can't be created, changed or deleted, and chat assignments point to the v3 editor (`ReadOnly.assignment_message`). Usage stats still save. Unset it and restart to undo it. The editor has the same flag. |
+| `WHEATIES_V3_EDITOR_URL` | Optional | Where read-only mode points people (default: `https://blolol.com/commands`) |
 
 ### Message Relay
 
